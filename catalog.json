@@ -4,5 +4,24 @@
   "path": "launcher/1.1.0-dd16d772009ef012.exe",
   "sha256": "dd16d772009ef012ff39f700221d4e85ae8bfda249175a5d8d42cf40b8adef6d"
  },
- "builds": []
+ "builds": [
+  {
+   "version": "0.66.0",
+   "date": "2026-12-27",
+   "sv": "Vilda dinosaurier jagar varandra, och det finns 57 fler av dem. Närstrid träffar nu där djurets kropp syns. 110 små fynd ligger utspridda, märkta med en orange trasa på en pinne. Upgrade gear visar vägen till nästa metall. Bältet är numrerat 1 till 8, och bågen har flyttat från 3 till 4. Välj Bring an earlier journey för att ta med din värld från 0.65.",
+   "en": "Wild dinosaurs hunt each other, and there are 57 more of them. Hand weapons now hit where the animal's body is. 110 small finds lie scattered, marked by an orange rag on a stick. Upgrade gear shows the way to the next metal. The belt is numbered 1 to 8, and the bow has moved from 3 to 4. Choose Bring an earlier journey to take your world along from 0.65.",
+   "manifest": "builds/0.66.0-b230f26433693821.json",
+   "sha256": "b230f2643369382103a3f7689d752e5c65342cef05930d1fa96bd5be9cc6771c",
+   "bytes": 189215789
+  },
+  {
+   "version": "0.65.0",
+   "date": "2026-12-26",
+   "sv": "Nio nya platser längs vägarna i ytterlanden, en i varje område. Bakom varje plats står en låda med utrustning, utom synhåll från vägen. I svårare områden är utrustningen bättre. Stranden där du börjar har fått en tydligare stig, våt sand och bränningar. Välj Bring an earlier journey för att ta med din värld från en äldre version.",
+   "en": "Nine new places along the outer roads, one in each region. Behind each stands a supply case, out of sight from the road. Harder regions hold better gear. The first beach has a clearer trail, wet sand and surf. Choose Bring an earlier journey to take your world along from an older version.",
+   "manifest": "builds/0.65.0-7b832019910e6a0b.json",
+   "sha256": "7b832019910e6a0b6a7a6b44b1b31e7da298ed2010de379d4c929e0f538da849",
+   "bytes": 189169912
+  }
+ ]
 }
