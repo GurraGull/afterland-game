@@ -1,8 +1,8 @@
 {
  "launcher": {
-  "version": "1.0.0",
-  "path": "launcher/1.0.0-8b8adad4681857aa.exe",
-  "sha256": "8b8adad4681857aaa410986b6a0165989dadc43ff041814da86fb58b2bb5cd53"
+  "version": "1.1.0",
+  "path": "launcher/1.1.0-dd16d772009ef012.exe",
+  "sha256": "dd16d772009ef012ff39f700221d4e85ae8bfda249175a5d8d42cf40b8adef6d"
  },
  "builds": []
 }
