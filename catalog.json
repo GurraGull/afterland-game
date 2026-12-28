@@ -6,6 +6,15 @@
  },
  "builds": [
   {
+   "version": "0.67.1",
+   "date": "2026-12-28",
+   "sv": "Börja bygga Ironmaw, en 30 meter hög maskin vid din bas. Bygg Assembly cradle från nivå 4 på en öppen yta, 24 x 32 meter, och bryt sedan Tide-iron i Drowned Flats. Bara benen finns än. Drowned Flats har fått toppar, dalar och en saltskål som töms två gånger om dygnet. Du kan rida rakt genom nya Meridian. Ruiner och platser längs vägarna står kvar när du bygger intill dem. Välj Bring an earlier journey för att ta med din värld från 0.66.",
+   "en": "Start building Ironmaw, a 30 metre tall machine at your base. Build the Assembly cradle from level 4 on open ground, 24 by 32 metres, then mine Tide-iron in the Drowned Flats. Only the legs exist so far. The Drowned Flats have peaks, valleys and a salt basin that drains twice a day. You can ride straight through the new Meridian. Ruins and roadside places stay when you build beside them. Choose Bring an earlier journey to take your world along from 0.66.",
+   "manifest": "builds/0.67.1-b14c4d7ac8160c96.json",
+   "sha256": "b14c4d7ac8160c9686134452be8e4259d8025581aaecb65e369f2339f8868d98",
+   "bytes": 193894681
+  },
+  {
    "version": "0.66.0",
    "date": "2026-12-27",
    "sv": "Vilda dinosaurier jagar varandra, och det finns 57 fler av dem. Närstrid träffar nu där djurets kropp syns. 110 små fynd ligger utspridda, märkta med en orange trasa på en pinne. Upgrade gear visar vägen till nästa metall. Bältet är numrerat 1 till 8, och bågen har flyttat från 3 till 4. Välj Bring an earlier journey för att ta med din värld från 0.65.",
