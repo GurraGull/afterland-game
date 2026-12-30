@@ -6,6 +6,15 @@
  },
  "builds": [
   {
+   "version": "0.69.1",
+   "date": "2026-12-30",
+   "sv": "Allt sedan 0.67.1 i en patch. Bygg klart Ironmaw, väck den och rid till en ny slutstrid. Klättra på färjan Last Light och Meridian, och utforska Field Station 9, grottan Sea Vault och Hollow Falls bakom vattenfallet. Havsjättar går förbi utanför stranden. Branta tak, sneda hörn, 26 möbler och bosstroféer. Två nya maskiner, och malm i klungor. När ni spelar ihop väntar spelet längre på en dator som öppnar världen långsamt. Välj Bring an earlier journey för att ta med din värld från 0.67.",
+   "en": "Everything since 0.67.1 in one patch. Finish Ironmaw, wake it and ride to a new last fight. Climb the ferry Last Light and the Meridian, and explore Field Station 9, the Sea Vault cave and Hollow Falls behind the waterfall. Giants wade past off the beach. Steep roofs, slanted corners, 26 pieces of furniture and boss trophies. Two new machines, and ore in clusters. Co-op waits longer for a computer that opens the world slowly. Choose Bring an earlier journey to take your world along from 0.67.",
+   "manifest": "builds/0.69.1-cde4c85153d8b12a.json",
+   "sha256": "cde4c85153d8b12ac3a9e95a1d7dae4597dcbe0d3af37dc198e22b7edf884b73",
+   "bytes": 207771997
+  },
+  {
    "version": "0.67.1",
    "date": "2026-12-28",
    "sv": "Börja bygga Ironmaw, en 30 meter hög maskin vid din bas. Bygg Assembly cradle från nivå 4 på en öppen yta, 24 x 32 meter, och bryt sedan Tide-iron i Drowned Flats. Bara benen finns än. Drowned Flats har fått toppar, dalar och en saltskål som töms två gånger om dygnet. Du kan rida rakt genom nya Meridian. Ruiner och platser längs vägarna står kvar när du bygger intill dem. Välj Bring an earlier journey för att ta med din värld från 0.66.",
